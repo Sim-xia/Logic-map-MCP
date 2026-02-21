@@ -1,0 +1,57 @@
+{
+  "name": "logicmap-mcp-server",
+  "version": "0.1.0",
+  "description": "A semantic knowledge graph tool for projects via Model Context Protocol",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "logicmap-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest --run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest --run --coverage",
+    "lint": "eslint src tests --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\"",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "mcp",
+    "knowledge-graph",
+    "code-understanding",
+    "ai-agent"
+  ],
+  "author": "LogicMap Contributors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/logicmap-mcp-server"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/logicmap-mcp-server/issues"
+  },
+  "homepage": "https://github.com/yourusername/logicmap-mcp-server#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "ajv": "^8.12.0",
+    "proper-lockfile": "^4.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/proper-lockfile": "^4.1.4",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "@vitest/coverage-v8": "^1.0.0",
+    "eslint": "^8.54.0",
+    "fast-check": "^3.15.0",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  }
+}
