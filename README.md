@@ -73,7 +73,7 @@ Add this to your `claude_desktop_config.json`:
 }
 ```
 
-### Usage with Kiro (VS Code)
+### Usage with Kiro (compatible with other vscode based IDE)
 
 Add the configuration to your MCP configuration file. Open the Command Palette (`Ctrl + Shift + P` or `Cmd + Shift + P`) and run `MCP: Open User Configuration`. This will open your user `mcp.json` file where you can add the server configuration.
 
