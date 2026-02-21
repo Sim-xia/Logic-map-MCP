@@ -287,4 +287,4 @@ This MCP server is licensed under the MIT License. This means you are free to us
 
 - [Model Context Protocol Documentation](https://modelcontextprotocol.io)
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)
-- [Issue Tracker](https://github.com/yourusername/logicmap-mcp-server/issues)
+- [Issue Tracker](https://github.com/Sim-xia/Logic-map-MCP/issues)
